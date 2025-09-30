@@ -504,12 +504,15 @@ body {
 .order-btns a:first-child {
     background: #222834;
     border-radius: 10px;
-    padding: 18px 30px;
+    padding: 18px 20px;
     width: 235px;
     font-weight: 700;
     font-size: 16px;
     line-height: 1.5625;
     color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .order-btns a:last-child {
@@ -519,8 +522,11 @@ body {
     line-height: 1.5625;
     color: white;
     border-radius: 10px;
-    padding: 18px 30px;
+    padding: 18px 20px;
     width: 194px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .politics-title {
@@ -592,6 +598,10 @@ body {
     font-size: 16px;
     line-height: 1.25;
     color: #686868;
+}
+
+.footer-mob {
+    display: none;
 }
 
 .contacts {
@@ -1221,4 +1231,556 @@ body {
     line-height: 1.1;
     text-transform: uppercase;
     color: #fff;
+}
+
+.about-list-mob {
+    display: none;
+}
+
+.services-wrapper-mob {
+    display: none;
+}
+
+@media screen and (max-width: 780px) {
+    .container {
+        max-width: 330px;
+    }
+
+    .politics-title {
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+
+    .footer {
+        display: none;
+    }
+
+    .footer-mob {
+        display: block;
+        margin-top: 60px;
+        margin-bottom: 30px;
+    }
+
+    .footer-wrapper {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        align-items: start;
+    }
+
+    .footer-logo img {
+        width: 60px;
+    }
+
+    .footer-list {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .footer-text {
+        font-size: 11px;
+        line-height: 1.81818;
+        color: #686868;
+        margin: 17px auto 0;
+    }
+
+    .header {
+        display: none;
+    }
+
+    .contacts-title {
+        font-weight: 500;
+        font-size: 20px;
+        color: black;
+    }
+
+    .contacts-wrapper {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 50px;
+    }
+
+    .contacts-wrapper::before {
+        display: none;
+    }
+
+    .contacts-info {
+        border-radius: 10px;
+        width: 100%;
+        padding: 30px 0 39px 23px;
+        gap: 20px;
+    }
+
+    .contacts-info p {
+        font-size: 16px;
+        line-height: 1.375;
+    }
+
+    .contacts-info span {
+        display: block;
+        margin-top: -10px;
+    }
+
+    .contacts-wrapper img {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    .contacts-links {
+        margin-top: 21px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .contacts-links  p {
+        width: 100%;
+    }
+
+    .contacts-links__wrapper {
+        gap: 19px;
+        flex-wrap: wrap;
+    }
+
+    .contacts-social {
+        display: flex;
+        gap: 6px;
+        align-items: center;
+    }
+
+    .connect {
+        margin-top: 20px;
+    }
+
+    .connect-title {
+        font-size: 20px;
+        max-width: 100px;
+    }
+
+    .connect-block {
+        padding: 27px 23px 39px 18px ;
+        margin-top: 27px;
+    }
+
+    .connect-block__title {
+        font-weight: 700;
+        font-size: 20px;
+    }
+
+    .connect-form {
+        margin-top: 8px;
+        display: flex;
+        gap: 18px 18px;
+        flex-wrap: wrap;
+        z-index: 10;
+        align-items: start;
+    }
+
+    .connect-form input {
+        width: 290px;
+    }
+
+    .connect-form p {
+        font-size: 16px;
+        line-height: 1.375;
+        margin-bottom: 8px;
+    }
+
+    .connect-form button {
+        width: 290px;
+        position: relative;
+        z-index: 10;
+    }
+
+    .connect-img {
+        position: absolute;
+        left: -500px;
+        z-index: 2;
+        top: 200px;
+    }
+
+
+    .cost {
+        margin-top: 58px;
+    }
+
+    .cost-title {
+        font-size: 20px;
+        max-width: 100px;
+    }
+
+    .cost-list p {
+        font-size: 11px;
+        max-width: 124px;
+    }
+
+    .cost-list {
+        gap: 72px;
+        margin-top: 30px;
+    }
+
+    .cost-list li div {
+        gap: 14px;
+    }
+
+    .cost-list span {
+        font-size: 14px;
+    }
+
+    .cost-list a {
+        width: 81px;
+        padding: 6px 0;
+    }
+
+    .services-wrapper {
+        display: none;
+    }
+
+    .services-wrapper-mob {
+        margin-top: 36px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .services-wrapper-mob img {
+        width: 100%;
+    }
+
+    .services-title {
+        font-size: 20px;
+        max-width: 100px;
+    }
+
+    .services-subtitle {
+        font-size: 34px;
+        line-height: 1.17647;
+        margin-bottom: 8px;
+    }
+
+    .services-cost {
+        position: relative;
+        left: auto;
+        top: auto;
+        font-size: 20px;
+        line-height: 2.048;
+        width: 175px;
+        display: block;
+        margin-bottom: 24px;
+    }
+
+    .services-desc {
+        margin-top: 26px;
+    }
+
+    .services-form {
+        margin-top: 11px;
+        gap: 12px;
+        flex-direction: column;
+    }
+
+    .services-form input {
+        width: 312px;
+    }
+
+    .services-form button {
+        padding: 17px 0 17px 26px;
+    }
+
+    .services-list {
+        margin-top: 46px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 34px;
+    }
+
+    .services-list li {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 7px;
+        justify-content: center;
+    }
+
+    .services-list li:first-child img {
+        width: 78px;
+    }
+
+    .services-list li:nth-child(2) img {
+        width: 48px;
+    }
+
+    .services-list li:nth-child(3) img {
+        width: 48px;
+    }
+
+    .services-list p {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .services-links {
+        margin-top: 15px;
+    }
+
+    .services-links ul {
+        display: flex;
+        gap: 12px;
+    }
+
+    .services-links a {
+        padding: 0 15px;
+        max-width: 135px;
+    }
+
+    .services-links p {
+        font-size: 11px;
+        line-height: 1.81818;
+        margin-top: 7px;
+    }
+
+
+    .about-wrapper{
+        border-radius: 10px;
+        padding: 15px 0 48px 21px;
+       background-position: center center;
+    }
+
+    .about-title {
+        font-size: 14px;
+    }
+
+    .about-desc {
+        font-size: 16px;
+        margin-top: 15px;
+        max-width: 231px;
+    }
+
+    .about-list {
+        display: none;
+    }
+
+    .about-list-mob {
+        display: flex;
+        gap: 30px 30px;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        margin-top: 16px;
+    }
+
+    .about-list__item {
+        border-radius: 10px;
+        background: rgba(63, 71, 92, 0.5);
+    }
+
+
+    .calculator {
+        margin-top: 31px;
+    }
+
+    .calculator-img4 {
+        position: absolute;
+        top: -171px;
+        left: 120px;
+        z-index: 2;
+    }
+
+    .calculator-title {
+        font-size: 16px;
+        max-width: 100px;
+    }
+
+    .calculator-blocks {
+        display: flex;
+        flex-direction: column;
+        margin-top: 28px;
+        gap: 26px;
+    }
+
+    .calculator-block {
+        padding: 21px 0 17px 20px;
+    }
+
+    .calculator-block__title {
+        font-size: 16px;
+        max-width: 149px;
+    }
+
+    .calculator-block__list {
+        gap: 5px;
+    }
+
+    .calculator-block__list li {
+        gap: 5px;
+    }
+
+    .calculator-block__list li img {
+        width: 16px;
+    }
+
+    .calculator-block__list li p {
+        font-size: 11px;
+        line-height: 1.81818;
+    }
+
+    .calculator-block__info {
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        gap: 10px;
+        margin-top: 30px;
+    }
+
+    .calculator-block__info a {
+        width: 139px;
+        height: 34px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 15px;
+        color: white;
+    }
+
+    .calculator-block__info span {
+        font-weight: 400;
+        font-size: 11px;
+        line-height: 1.13636;
+    }
+
+    .calculator-img1 {
+        display: none;
+        position: absolute;
+        right: 47px;
+        top: 32px;
+        z-index: 3;
+    }
+
+    .calculator-img2 {
+        display: none;
+        position: absolute;
+        right: 11px;
+        bottom: 37px;
+        z-index: 3;
+    }
+
+    .calculator-img3 {
+        display: none;
+        position: absolute;
+        right: 17px;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+
+
+    .mission {
+        margin-top: 24px;
+    }
+
+    .mission-wrapper {
+        display: flex;
+        flex-direction: column;
+        gap: 33px;
+        justify-content: space-between;
+    }
+
+    .mission-title {
+        font-size: 20px;
+        max-width: 270px;
+    }
+
+    .mission-desc {
+        font-size: 14px;
+        line-height: 2.07143;
+        margin-top: 9px;
+        max-width: 100%;
+    }
+
+    .mission-list {
+        gap: 32px;
+        margin-top:23px;
+    }
+
+    .mission-list li {
+        width: 100%;
+        font-size: 11px;
+        padding: 20px 25px 20px 44px;
+    }
+
+    .mission-list li::before {
+        left: 22px;
+        width: 5px;
+        height: 5px;
+    }
+
+    .examples {
+        margin-top: 13px;
+    }
+
+    .examples-title {
+        font-size: 20px;
+    }
+
+    .examples-list {
+        margin-top: 28px;
+        gap: 44px;
+        flex-direction: column;
+    }
+
+    .examples-list__item {
+        padding: 28px 40px 29px 32px;
+    }
+
+    .examples-list__item-title {
+        margin-top: 16px;
+    }
+
+    .examples-list__item-desc {
+        font-size: 11px;
+        margin-top: 30px;
+    }
+
+
+    .order {
+        margin-top: 46px;
+    }
+
+    .order-wrapper {
+        padding: 48px 17px 32px 32px;
+    }
+
+    .order-wrapper img {
+        display: none;
+    }
+
+    .order-title {
+        font-size: 16px;
+        max-width: 256px;
+    }
+
+    .order-desc {
+        font-size: 11px;
+        margin-top: 8px;
+        max-width: 285px;
+    }
+
+    .order-btns {
+        margin-top: 183px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .order-btns a:first-child {
+        padding: 13px 15px;
+        width: 175px;
+        font-size: 13px;
+    }
+
+    .order-btns a:last-child {
+        font-size: 13px;
+        padding: 13px 15px;
+        width: 175px;
+    }
 }
