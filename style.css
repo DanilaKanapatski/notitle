@@ -1241,6 +1241,26 @@ body {
     display: none;
 }
 
+.header-mob {
+    display: none;
+}
+
+.menu {
+    display: none;
+}
+
+.main-img2 {
+    display: none;
+}
+
+.order-wrapper .order-img {
+    display: none;
+}
+
+.contacts-img2 {
+    display: none;
+}
+
 @media screen and (max-width: 780px) {
     .container {
         max-width: 330px;
@@ -1326,6 +1346,14 @@ body {
     .contacts-wrapper img {
         width: 100%;
         border-radius: 10px;
+    }
+
+    .contacts-img1 {
+        display: none;
+    }
+
+    .contacts-img2 {
+        display: block;
     }
 
     .contacts-links {
@@ -1543,6 +1571,7 @@ body {
 
 
     .about-wrapper{
+        background-image: url("./assets/images/about-mob.png");
         border-radius: 10px;
         padding: 15px 0 48px 21px;
        background-position: center center;
@@ -1555,11 +1584,15 @@ body {
     .about-desc {
         font-size: 16px;
         margin-top: 15px;
-        max-width: 231px;
+        max-width: 222px;
     }
 
     .about-list {
         display: none;
+    }
+
+    .about-list__item-desc {
+        max-width: 102px;
     }
 
     .about-list-mob {
@@ -1605,7 +1638,7 @@ body {
 
     .calculator-block__title {
         font-size: 16px;
-        max-width: 149px;
+        max-width: 144px;
     }
 
     .calculator-block__list {
@@ -1654,6 +1687,27 @@ body {
         position: absolute;
         right: 47px;
         top: 32px;
+        z-index: 3;
+    }
+
+    .calculator-img5 {
+        position: absolute;
+        right: 5px;
+        top: 21px;
+        z-index: 3;
+    }
+
+    .calculator-img6 {
+        position: absolute;
+       bottom: 5px;
+        right: 13px;
+        z-index: 3;
+    }
+
+    .calculator-img7 {
+        position: absolute;
+        top: 28px;
+        right: 38px;
         z-index: 3;
     }
 
@@ -1732,6 +1786,10 @@ body {
         padding: 28px 40px 29px 32px;
     }
 
+    .examples-list__item img {
+        width: 40px;
+    }
+
     .examples-list__item-title {
         margin-top: 16px;
     }
@@ -1762,7 +1820,15 @@ body {
     .order-desc {
         font-size: 11px;
         margin-top: 8px;
-        max-width: 285px;
+        max-width: 273px;
+    }
+
+    .order-wrapper .order-img {
+        position: absolute;
+        width: 100%;
+        top: 0;
+        left: 0;
+        display: block;
     }
 
     .order-btns {
@@ -1783,4 +1849,202 @@ body {
         padding: 13px 15px;
         width: 175px;
     }
+
+    .header-mob {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 25px 0;
+    }
+
+    .header-logo img{
+        width: 60px;
+    }
+
+    /* Кнопка-бургер */
+    .burger {
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        background: #496a8b;
+        display: flex;
+        justify-content: center;
+        gap: 3px;
+        flex-direction: column;
+        align-items: center;
+        cursor: pointer;
+        position: relative;
+    }
+
+    .burger span {
+        display: block;
+        width: 18px;
+        height: 2px;
+        background: #b33a2f;
+        transition: 0.3s;
+    }
+
+    /* Меню */
+    .menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        background: white;
+        padding-top: 61px;
+        gap: 12px;
+        padding-left: 27px;
+        transition: right 0.3s ease;
+        z-index: 100;
+    }
+
+    .menu.active {
+        right: 0;
+    }
+
+    .menu a {
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 1.25;
+        transition: 0.2s;
+    }
+
+    .menu a:hover {
+        color: #222834;
+        font-weight: bold;
+    }
+
+    .menu p {
+        font-weight: 500;
+        font-size: 11px;
+        line-height: 1.81818;
+        color: #686868;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    .burger.active span:nth-child(1) {
+        transform: rotate(45deg);
+        position: absolute;
+        top: 16px;
+    }
+    .burger.active span:nth-child(2) {
+        transform: rotate(-45deg);
+        position: absolute;
+        top: 16px;
+    }
+    .burger.active span:nth-child(3) {
+        opacity: 0;
+    }
+
+    .burger.active {
+        z-index: 1000;
+    }
+
+
+    .main-title {
+        font-size: 20px;
+        max-width: 100px;
+    }
+
+    .main-wrapper {
+        flex-direction: column;
+        margin-top: 11px;
+        gap: 36px;
+    }
+
+    .main-firstBlock__content {
+        padding: 14px 0 39px 22px;
+        width: 100%;
+        margin-top: 22px;
+    }
+
+    .main-firstBlock__content {
+        display: flex;
+        gap: 17px;
+    }
+
+    .main-firstBlock__content img {
+        display: none;
+        position: absolute;
+        right: -76px;
+        bottom: -6px;
+        z-index: 2;
+    }
+
+    .main-firstBlock__content span {
+        font-size: 16px;
+        line-height: 1.375;
+    }
+
+    .main-firstBlock__content input {
+        padding-left: 8px;
+    }
+
+    .main-secondBlock {
+        display: flex;
+        flex-direction: column;
+        gap: 31px;
+    }
+
+    .main-secondBlock img {
+        width: 100%;
+    }
+
+    .main-img1 {
+        display: none;
+    }
+
+    .main-firstBlock__content .main-img2 {
+        display: block;
+        position: absolute;
+        bottom: 0;
+        right: 4px;
+    }
+
+    .main-secondBlock__content {
+        gap: 37px;
+        width: 100%;
+    }
+
+    .main-secondBlock__content input {
+        padding-left: 8px;
+    }
+
+    .main-secondBlock__content span {
+        font-size: 16px;
+        line-height: 1.375;
+    }
+
+    .questions {
+        margin-top: 41px;
+    }
+
+    .questions-buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 13px;
+    }
+
+    .questions-list {
+        width: 100%;
+        max-width: 100%;
+        margin: 26px auto 0;
+    }
+
+    .questions-list li {
+        padding: 20px 24px;
+
+    }
+
+    .questions-list li::after {
+        content: url("assets/images/arrow.svg");
+        position: absolute;
+        right: 24px;
+        top: 20px;
+    }
+
 }
